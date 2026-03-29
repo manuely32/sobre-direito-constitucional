@@ -1,7 +1,7 @@
 # 📘 Caderno Temático: Direito Administrativo
 # 1. Contexto e Objetivos
- O tema escolhido para este caderno é Direito Administrativo, uma disciplina essencial para concursos públicos.
-
+ O tema escolhido para este caderno é Direito Administrativo, uma disciplina essencial para concursos públicos. 
+ 
 **Objetivos de estudo:** <br>
  * Consolidar os principais conceitos e fundamentos do Direito Administrativo.<br>
  * Facilitar revisões rápidas e direcionadas para provas, por meio de resumos estruturados.<br>
@@ -9,7 +9,7 @@
  * Explorar o uso de IA como ferramenta de apoio aos estudos;
 
 # 2. Curadoria de Fontes
-As fontes abertas selecionadas e disponibilizadas em formato texto/PDF para upload no NotebookLM foram:
+Abaixo algumas das fontes abertas selecionadas e disponibilizadas em formato texto/PDF para upload no NotebookLM:
 
 * Lei nº 8.112/1990 – Regime Jurídico dos Servidores Públicos Federais: https://www2.senado.leg.br/bdsf/bitstream/handle/id/560157/Lei_8112_1ed.pdf
 * Resumo esquematizado  de Direito Administrativo: https://gratis.estrategiaconcursos.com.br/wp-content/uploads/2023/10/Ebook-Direito-Administrativo-Resumo-esquematizado-2.pdf
@@ -31,11 +31,11 @@ Durante a interação com a IA, foram elaboradas algumas perguntas e variações
 
 * Variação de prompt da pergunta 2: <br>
    "Sobre o principio da eficiência, dê um exemplo de como geralmente ele é cobrado nas provas de concurso"
-   * Resposta: Ao refazer a pergunta 2 especificando um principio a resposta obtida foi mais objetiva e completa, trazendo como as bancas costumam cobrar cada ponto deste principio.
+   * Resposta: Ao refazer a pergunta 2 especificando um principio a resposta obtida foi mais objetiva e completa, demonstrando como as bancas costumam cobrar cada ponto deste principio.
    * Cicatriz: necessário especificar um unico princípio.
 
 # 4. Miniguia de Estudo
-**Resumos Estruturados** <br>
+**4.1 Resumos Estruturados** <br>
 * **Conceito de Direito Administrativo** <br>
   É o ramo do direito público que trata das regras que regulam a atuação da Administração Pública e sua relação com os administrados, sempre visando o interesse publico.
 
@@ -76,5 +76,29 @@ Durante a interação com a IA, foram elaboradas algumas perguntas e variações
   * Garantir isonomia
   * Selecionar proposta mais vantajosa
   * Promover desenvolvimento nacional
+
+**4.2 Glossário** <br>
+  * Administração Pública → conjunto de órgãos e agentes do Estado
+  * Ato administrativo → manifestação unilateral da Administração
+  * Servidor público → pessoa legalmente investida em cargo público
+  * Licitação → processo para contratação pública
+  * Poder de polícia → limitar direitos em prol do interesse coletivo
+
+**4.3 Prompts Reutilizáveis** <br>
+  Abaixo alguns prompts que podem ser utilizados apenas modificando o tema.
+  * Para resumo rápido <br>
+      "Resuma [tema] de Direito Administrativo em tópicos para concurso."
+
+  * Para aprofundamento <br>
+      "Explique [tema] com base na legislação brasileira e traga exemplos práticos."
+
+  * Para treino de prova <br>
+      "Crie 5 questões de múltipla escolha sobre [tema], nível banca FCC/FGV, com gabarito comentado."
+
+  * Para revisão com pegadinhas <br>
+      "Explique [tema] destacando erros comuns em provas de concurso."
+
+  * Para comparação <br>
+      "Compare [conceito A] e [conceito B] no Direito Administrativo."
   
 
